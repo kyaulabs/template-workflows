@@ -13,6 +13,8 @@
 
 Organization workflow repo containing all of the Github actions currently in use.
 
+For Unity projects, read [Unity activation](docs/unity-activation.md) before enabling the example workflows.
+
 # Attribution
 
 * [luacheck](https://github.com/lunarmodules/luacheck): A tool for linting and static analysis of Lua code. (lua)
